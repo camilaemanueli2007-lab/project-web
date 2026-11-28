@@ -1,0 +1,18 @@
+/* Azul pastel — #89AFC4
+
+Verde pastel — #AFC5A0
+
+Amarelo amarronzado — #D6B477*/
+
+
+header{
+    background-color: #89AFC4;
+margin-top:-23px;
+margin-left: -10px;
+padding: 30px;
+}
+
+.logo{
+background-color: white;
+border-radius: 30px;
+}
