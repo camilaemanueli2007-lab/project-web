@@ -15,7 +15,7 @@ padding: 20px;
 
 }
 header{
-    background-image:linear-gradient( #89AFC4,#f5d493 );
+background-image:linear-gradient( #89AFC4,#f5d493 );
 margin-top:-23px;
 margin-left: -10px;
 padding: 30px;
@@ -57,6 +57,7 @@ margin: -20px;
 margin-top: 10px;
 padding: 20px;
 background-image: linear-gradient(#f5d493, #89AFC4);
+ 
 }
 
 .top{ 
@@ -64,6 +65,14 @@ background-image: linear-gradient(#f5d493, #89AFC4);
     border-radius: 30px;
     border-color: #f5d493;
 padding: 15px;
+}
+.top2{
+        background-color: #faebcf;
+    border-radius: 30px;
+    border-color: #f5d493;
+padding: 15px;
+margin-left: 15px;
+margin-right: 15px;
 }
 
 .main{
@@ -103,4 +112,31 @@ margin-top: 15px;
     padding: 15px;
     border-radius: 30px;
 
+}
+.table{
+     background-color: #faebcf;
+    padding: 15px;
+    border-radius: 30px;
+    margin-top: 15px;
+}
+.subscription{
+     background-color: #faebcf;
+    padding: 15px;
+    border-radius: 30px;
+    
+}
+.subscription form{
+     display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 250px;
+    box-sizing: border-box;
+
+}
+.table, th, td {
+    border: 1px solid black;
+}
+th, td {
+    padding: 10px;
+    border: 1px solid black;
 }
