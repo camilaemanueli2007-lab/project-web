@@ -2,11 +2,20 @@
 
 Verde pastel — #AFC5A0
 
-Amarelo amarronzado — #D6B477*/
+Amarelo amarronzado — #D6B477
 
+#faebcf */
 
+body{
+background-color: #f5d493;   
+
+}
+main{
+padding: 20px;
+
+}
 header{
-    background-color: #89AFC4;
+    background-image:linear-gradient( #89AFC4,#f5d493 );
 margin-top:-23px;
 margin-left: -10px;
 padding: 30px;
@@ -40,4 +49,50 @@ margin-left: 150px;
     width: 100px;
     height: 100px;
     object-fit: contain;
+}
+
+footer{ 
+background-color: #89AFC4;
+margin: -20px;
+margin-top: 10px;
+padding: 20px;
+background-image: linear-gradient(#f5d493, #89AFC4);
+}
+
+.top{ 
+    background-color: #faebcf;
+    border-radius: 30px;
+padding: 15px;
+}
+
+.main{
+    background-color: #ffe5b2;
+    margin-top: 15px;
+    padding: 30px;
+    border-radius: 30px;
+}
+
+.divWorld{
+    background-color: #faebcf;
+    padding: 15px;
+    border-radius: 30px;
+}
+
+.divStory{
+        background-color: #faebcf;
+    padding: 15px;
+    border-radius: 30px;
+margin-top: 15px;
+}
+.divCharac{
+        background-color: #faebcf;
+    padding: 15px;
+    border-radius: 30px;
+margin-top: 15px;
+}
+.divBerk{
+        background-color: #faebcf;
+    padding: 15px;
+    border-radius: 30px;
+margin-top: 15px;
 }
