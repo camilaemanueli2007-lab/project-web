@@ -166,3 +166,12 @@ th, td {
   display: block;
   border-radius: 10px;
 }
+
+.mundo-dragoes {
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+    url("../project-web/imgs/toothy\ and\ hiccup.jpg") center / cover no-repeat;
+  color: white;
+  padding: 40px 30px;
+  border-radius: 24px;
+}
